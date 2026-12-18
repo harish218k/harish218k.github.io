@@ -17,7 +17,12 @@ export function GET() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-          <div style={{ width: 64, height: 64, borderRadius: 18, background: "linear-gradient(135deg,#6d63ee,#3e329e)", display: "flex" }} />
+          <svg width="72" height="72" viewBox="0 0 64 64">
+            <rect width="64" height="64" rx="16" fill="#151a36" />
+            <rect x="15" y="18" width="8" height="32" rx="3" fill="#fff" />
+            <rect x="20" y="31" width="20" height="7" rx="2.5" fill="#fff" />
+            <path d="M37 50V24h-5l9-12 9 12h-5v26z" fill="#8b7ff5" />
+          </svg>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <span style={{ fontSize: 32, fontWeight: 800 }}>{siteConfig.brandName}</span>
             <span style={{ fontSize: 22, color: "#64748b" }}>{siteConfig.tagline} · {siteConfig.location}</span>

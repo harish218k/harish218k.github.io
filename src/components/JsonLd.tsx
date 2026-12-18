@@ -13,7 +13,7 @@ export function JsonLd() {
     url,
     description: siteConfig.seo.description,
     image: `${url}/og-image.png`,
-    logo: `${url}/icon.svg`,
+    logo: `${url}/apple-icon.png`,
     priceRange: "₹4,999 - ₹11,999 per month",
     areaServed: [
       { "@type": "State", name: "Tamil Nadu" },
