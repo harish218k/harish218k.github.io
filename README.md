@@ -11,7 +11,8 @@ Personal SEO and GEO (AI search) consultancy website with monthly subscription p
 - Real enquiry delivery, validated on both client and server (zod):
   - **Server mode** (Vercel / Node): `/api/enquiry` sends email via **Resend** or **SMTP**, with honeypot,
     time-trap, same-origin check, rate limiting, payload size limit and optional **Cloudflare Turnstile**.
-  - **Static mode** (GitHub Pages): form posts to **Web3Forms** (free), with honeypot + time-trap.
+  - **Static mode** (GitHub Pages): form posts to **Web3Forms** if `NEXT_PUBLIC_WEB3FORMS_KEY` is set, otherwise to
+    **FormSubmit** using `NEXT_PUBLIC_CONTACT_EMAIL` (no key needed; confirm FormSubmit's one-time activation email).
   - If delivery is not configured, the form says so honestly and offers WhatsApp/email instead. No fake success.
 - WhatsApp: floating button, contact links and "Enquire on WhatsApp" with the form details prefilled.
 - Technical SEO: unique titles/descriptions, canonical URLs, Open Graph/Twitter cards, generated OG image,
@@ -22,6 +23,7 @@ Personal SEO and GEO (AI search) consultancy website with monthly subscription p
 ## Configure your details
 
 All contact details live in environment variables (see `.env.example`). Anything left empty is hidden.
+The live public values are committed in `.env.production`; never put secrets there.
 
 | Variable | Example |
 |---|---|

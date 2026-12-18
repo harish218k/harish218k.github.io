@@ -12,8 +12,8 @@ type Props = {
   whatsappNumber: string;
   email: string;
   turnstileSiteKey: string;
-  /** "api" = own server route; "web3forms" = static hosting; "none" = static without a key */
-  mode: "api" | "web3forms" | "none";
+  /** "api" = own server route; "web3forms" / "formsubmit" = static hosting; "none" = not configured */
+  mode: "api" | "web3forms" | "formsubmit" | "none";
   web3formsKey?: string;
   brandName: string;
 };
@@ -174,6 +174,30 @@ export function ContactForm({ whatsappNumber, email, turnstileSiteKey, mode, web
         });
         data = await res.json().catch(() => ({}));
         ok = res.ok && data.success === true;
+        if (!ok) data.error = `Sorry, your enquiry could not be sent right now.${alt ? ` Please contact me on ${alt} instead.` : " Please try again later."}`;
+      } else if (mode === "formsubmit") {
+        const d = parsed.data;
+        const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(email)}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            _subject: `New SEO enquiry: ${d.businessName} (${planLabels[d.plan].split(" - ")[0]})`,
+            _replyto: d.email,
+            _template: "table",
+            _captcha: "false",
+            _honey: "",
+            "Full name": d.fullName,
+            "Business name": d.businessName,
+            Email: d.email,
+            WhatsApp: d.whatsapp,
+            Website: d.website || "-",
+            Location: d.location,
+            Package: planLabels[d.plan],
+            Message: d.message,
+          }),
+        });
+        const fs = (await res.json().catch(() => ({}))) as { success?: string | boolean; message?: string };
+        ok = res.ok && String(fs.success) === "true";
         if (!ok) data.error = `Sorry, your enquiry could not be sent right now.${alt ? ` Please contact me on ${alt} instead.` : " Please try again later."}`;
       } else {
         const res = await fetch("/api/enquiry", {

@@ -65,7 +65,7 @@ export function Contact() {
             whatsappNumber={siteConfig.whatsapp}
             email={siteConfig.email}
             turnstileSiteKey={siteConfig.turnstileSiteKey}
-            mode={siteConfig.isStatic ? (siteConfig.web3formsKey ? "web3forms" : "none") : "api"}
+            mode={siteConfig.isStatic ? (siteConfig.web3formsKey ? "web3forms" : siteConfig.email ? "formsubmit" : "none") : "api"}
             web3formsKey={siteConfig.web3formsKey}
             brandName={siteConfig.brandName}
           />

@@ -26,6 +26,26 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - run: npm ci
+      - name: Apply optional repository variables
+        # Values in .env.production are the defaults; any non-empty repository
+        # variable (Settings > Secrets and variables > Actions > Variables) overrides them.
+        env:
+          BRAND_NAME: ${{ vars.BRAND_NAME }}
+          OWNER_NAME: ${{ vars.OWNER_NAME }}
+          LOCATION: ${{ vars.LOCATION }}
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          WHATSAPP_NUMBER: ${{ vars.WHATSAPP_NUMBER }}
+          PHONE: ${{ vars.PHONE }}
+          LINKEDIN_URL: ${{ vars.LINKEDIN_URL }}
+          INSTAGRAM_URL: ${{ vars.INSTAGRAM_URL }}
+          FACEBOOK_URL: ${{ vars.FACEBOOK_URL }}
+          X_URL: ${{ vars.X_URL }}
+          WEB3FORMS_KEY: ${{ vars.WEB3FORMS_KEY }}
+        run: |
+          : > .env.production.local
+          for v in BRAND_NAME OWNER_NAME LOCATION CONTACT_EMAIL WHATSAPP_NUMBER PHONE LINKEDIN_URL INSTAGRAM_URL FACEBOOK_URL X_URL WEB3FORMS_KEY; do
+            if [ -n "${!v}" ]; then printf 'NEXT_PUBLIC_%s=%s\n' "$v" "${!v}" >> .env.production.local; fi
+          done
       - name: Build static site
         run: npm run build
         env:
@@ -33,17 +53,6 @@ jobs:
           # Custom domain? Set repository variable SITE_URL (e.g. https://www.yourdomain.com); the base path is then dropped.
           NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}
           NEXT_PUBLIC_BASE_PATH: ${{ vars.SITE_URL == '' && steps.pages.outputs.base_path || '' }}
-          NEXT_PUBLIC_BRAND_NAME: ${{ vars.BRAND_NAME }}
-          NEXT_PUBLIC_OWNER_NAME: ${{ vars.OWNER_NAME }}
-          NEXT_PUBLIC_LOCATION: ${{ vars.LOCATION }}
-          NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
-          NEXT_PUBLIC_WHATSAPP_NUMBER: ${{ vars.WHATSAPP_NUMBER }}
-          NEXT_PUBLIC_PHONE: ${{ vars.PHONE }}
-          NEXT_PUBLIC_LINKEDIN_URL: ${{ vars.LINKEDIN_URL }}
-          NEXT_PUBLIC_INSTAGRAM_URL: ${{ vars.INSTAGRAM_URL }}
-          NEXT_PUBLIC_FACEBOOK_URL: ${{ vars.FACEBOOK_URL }}
-          NEXT_PUBLIC_X_URL: ${{ vars.X_URL }}
-          NEXT_PUBLIC_WEB3FORMS_KEY: ${{ vars.WEB3FORMS_KEY }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
