@@ -26,7 +26,7 @@ All contact details live in environment variables (see `.env.example`). Anything
 | Variable | Example |
 |---|---|
 | `NEXT_PUBLIC_SITE_URL` | `https://www.yourdomain.com` |
-| `NEXT_PUBLIC_BRAND_NAME` / `NEXT_PUBLIC_OWNER_NAME` | `Dhinesh SEO` / `Dhinesh` |
+| `NEXT_PUBLIC_BRAND_NAME` / `NEXT_PUBLIC_OWNER_NAME` | `Harish SEO` / `Harish` |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | `hello@yourdomain.com` |
 | `NEXT_PUBLIC_WHATSAPP_NUMBER` / `NEXT_PUBLIC_PHONE` | `919876543210` (country code, digits only) |
 | `NEXT_PUBLIC_LINKEDIN_URL` etc. | full profile URLs |

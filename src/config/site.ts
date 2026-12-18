@@ -17,8 +17,8 @@ function resolveSiteUrl() {
 
 export const siteConfig = {
   url: resolveSiteUrl(),
-  brandName: clean(process.env.NEXT_PUBLIC_BRAND_NAME) || "Dhinesh SEO",
-  ownerName: clean(process.env.NEXT_PUBLIC_OWNER_NAME) || "Dhinesh",
+  brandName: clean(process.env.NEXT_PUBLIC_BRAND_NAME) || "Harish SEO",
+  ownerName: clean(process.env.NEXT_PUBLIC_OWNER_NAME) || "Harish",
   tagline: "SEO & GEO Consultant",
   location: clean(process.env.NEXT_PUBLIC_LOCATION) || "Tamil Nadu, India",
   email: clean(process.env.NEXT_PUBLIC_CONTACT_EMAIL),
