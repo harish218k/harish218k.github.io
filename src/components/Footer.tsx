@@ -106,6 +106,7 @@ export function Footer() {
           <ul className="flex gap-5">
             <li><Link href="/privacy-policy" className="transition hover:text-white">Privacy Policy</Link></li>
             <li><Link href="/terms-and-conditions" className="transition hover:text-white">Terms &amp; Conditions</Link></li>
+            <li><a href={`${siteConfig.basePath}/sitemap.xml`} className="transition hover:text-white">Sitemap</a></li>
           </ul>
         </div>
       </div>
