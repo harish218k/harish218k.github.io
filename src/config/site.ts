@@ -15,6 +15,9 @@ function resolveSiteUrl() {
   return "http://localhost:3000";
 }
 
+/** Homepage headline. The H1 and the meta title are both built from this, so they always match. */
+const headline = { lead: "SEO & GEO Services in India for", highlight: "Google and AI Search" } as const;
+
 export const siteConfig = {
   url: resolveSiteUrl(),
   brandName: clean(process.env.NEXT_PUBLIC_BRAND_NAME) || "Harish SEO",
@@ -42,7 +45,8 @@ export const siteConfig = {
    */
   enableFaqSchema: false,
   seo: {
-    title: "SEO & GEO Services in India | SEO Freelancer in Tamil Nadu",
+    headline,
+    title: `${headline.lead} ${headline.highlight}`,
     description:
       "SEO and GEO services in India to grow your visibility on Google and in AI answers. On-page, technical and AI SEO by a Tamil Nadu freelancer, from ₹4,999/month.",
   },
