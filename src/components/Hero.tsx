@@ -15,15 +15,15 @@ export function Hero() {
       <div className="container-x relative grid items-center gap-14 pt-14 pb-20 sm:pt-20 lg:grid-cols-[1.05fr_1fr] lg:gap-10 lg:pt-24 lg:pb-28">
         <div>
           <span className="eyebrow">
-            <Sparkles className="h-3.5 w-3.5" aria-hidden="true" /> SEO + GEO Consultant · {siteConfig.location}
+            <Sparkles className="h-3.5 w-3.5" aria-hidden="true" /> SEO Freelancer · {siteConfig.location}
           </span>
           <h1 id="hero-title" className="mt-5 text-[2.35rem] leading-[1.1] font-extrabold sm:text-5xl lg:text-[3.35rem]">
-            Grow Your Business with Smarter SEO &amp;{" "}
+            SEO Services in India for Google &amp;{" "}
             <span className="bg-gradient-to-r from-brand-600 to-violet-500 bg-clip-text text-transparent">AI Search Visibility</span>
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-600 sm:text-lg">
-            Practical SEO and GEO strategies that help businesses improve Google visibility, attract qualified traffic and get
-            discovered across AI-powered search experiences.
+            Practical SEO and AI SEO services from a freelancer based in Tamil Nadu. Improve your Google visibility, attract qualified
+            traffic and get discovered in AI-powered search with generative engine optimization (GEO).
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link href="/#pricing" className="btn-primary">

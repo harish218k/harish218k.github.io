@@ -21,7 +21,7 @@ export function JsonLd() {
     ],
     address: { "@type": "PostalAddress", addressRegion: location.split(",")[0]?.trim() || "Tamil Nadu", addressCountry: "IN" },
     founder: { "@type": "Person", name: ownerName },
-    knowsAbout: ["Search engine optimization", "Technical SEO", "Generative engine optimization", "Answer engine optimization", "Keyword research", "Content SEO"],
+    knowsAbout: ["Search engine optimization", "Technical SEO", "AI SEO", "Generative engine optimization", "Answer engine optimization", "Keyword research", "Content SEO"],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Monthly SEO packages",

@@ -56,9 +56,9 @@ export const services = [
   },
   {
     id: "geo-aeo",
-    title: "GEO / AEO",
+    title: "AI SEO (GEO & AEO)",
     icon: "Sparkles",
-    summary: "Help your brand get understood and cited across AI-powered search experiences.",
+    summary: "Generative engine optimization and answer engine optimization that help AI search tools understand and cite your brand.",
     points: [
       "AI search visibility strategy",
       "Answer-focused content optimization",
@@ -212,7 +212,7 @@ export const industries = [
   { icon: "Bed", title: "Mattress Manufacturers", text: "Rank for product, dealer and city-specific mattress searches." },
   { icon: "Stethoscope", title: "Healthcare", text: "Help patients find your clinic or hospital with trustworthy content." },
   { icon: "Building2", title: "Real Estate", text: "Capture buyers searching for projects and properties by location." },
-  { icon: "Store", title: "Local Businesses", text: "Win more calls and visits from Google Maps and local search." },
+  { icon: "Store", title: "Local Businesses", text: "Local SEO services to win more calls and visits from Google Maps and local search." },
   { icon: "ShoppingCart", title: "E-commerce", text: "Grow organic product and category traffic that converts to sales." },
 ] as const;
 
@@ -226,12 +226,12 @@ export const faqs = [
     a: "SEO is a long-term process. Technical fixes and on-page improvements can start showing early movement within a few weeks, while meaningful growth in rankings and traffic usually takes three to six months or more, depending on your competition, website condition and industry.",
   },
   {
-    q: "What is GEO and how does it help my business?",
-    a: "GEO (Generative Engine Optimization), also called AEO (Answer Engine Optimization), is the practice of making your content easy for AI-powered search tools to understand, trust and reference. It focuses on clear answers, strong entity signals, structured data and topical authority, which improves the chance of your brand being mentioned in AI-generated answers alongside traditional search results.",
+    q: "What is AI SEO, and how does generative engine optimization (GEO) help my business?",
+    a: "AI SEO means optimizing your website for AI-powered search as well as traditional results. It covers GEO (Generative Engine Optimization) and the closely related AEO (Answer Engine Optimization), the practice of making your content easy for AI-powered search tools to understand, trust and reference. It focuses on clear answers, strong entity signals, structured data and topical authority, which improves the chance of your brand being mentioned in AI-generated answers alongside traditional search results.",
   },
   {
     q: "Do you work with businesses outside Tamil Nadu?",
-    a: "Yes. I'm based in Tamil Nadu, and I work with businesses across India, including all major cities. SEO work is done remotely, with updates over WhatsApp, email and calls.",
+    a: "Yes. I'm based in Tamil Nadu, and I offer SEO services to businesses in Chennai, Coimbatore, Madurai and other cities across India. SEO work is done remotely, with updates over WhatsApp, email and calls.",
   },
   {
     q: "Can I change my subscription plan?",

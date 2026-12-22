@@ -42,9 +42,9 @@ export const siteConfig = {
    */
   enableFaqSchema: false,
   seo: {
-    title: "SEO Freelancer in Tamil Nadu | Monthly SEO & GEO Packages in India",
+    title: "SEO Services in India | SEO Freelancer in Tamil Nadu | AI SEO",
     description:
-      "Freelance SEO consultant in Tamil Nadu offering affordable monthly SEO packages, technical SEO and GEO (AI search) optimization for small businesses, manufacturers and exporters across India.",
+      "SEO services in India from an SEO freelancer based in Tamil Nadu. On-page SEO, technical SEO and AI SEO services (GEO), with monthly packages from ₹4,999.",
   },
 } as const;
 
