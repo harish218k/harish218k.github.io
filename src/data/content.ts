@@ -3,7 +3,7 @@ export type PlanId = "starter" | "growth" | "seo-geo" | "custom";
 export const services = [
   {
     id: "on-page-seo",
-    title: "On-Page SEO",
+    title: "On-Page SEO Services",
     icon: "FileText",
     summary: "Make every important page clear to search engines and useful to visitors.",
     points: [
@@ -17,7 +17,7 @@ export const services = [
   },
   {
     id: "technical-seo",
-    title: "Technical SEO",
+    title: "Technical SEO Services",
     icon: "Wrench",
     summary: "Fix the foundations so Google can crawl, render and index your site properly.",
     points: [
@@ -31,7 +31,7 @@ export const services = [
   },
   {
     id: "off-page-seo",
-    title: "Off-Page SEO",
+    title: "Off-Page SEO Services",
     icon: "Link2",
     summary: "Build relevant authority signals the white-hat way, without spammy shortcuts.",
     points: [
@@ -56,7 +56,7 @@ export const services = [
   },
   {
     id: "geo-aeo",
-    title: "AI SEO (GEO & AEO)",
+    title: "GEO Services (AI SEO & AEO)",
     icon: "Sparkles",
     summary: "Generative engine optimization and answer engine optimization that help AI search tools understand and cite your brand.",
     points: [
@@ -79,6 +79,29 @@ export const services = [
       "Content strategy",
       "On-page content improvements",
     ],
+  },
+] as const;
+
+export const seoVsGeoRows = [
+  {
+    label: "Goal",
+    seo: "Rank higher in search results and earn clicks to your website.",
+    geo: "Be mentioned and cited when AI tools answer your buyers' questions.",
+  },
+  {
+    label: "Where it shows",
+    seo: "Google and Bing search results, and Google Maps for local searches.",
+    geo: "AI answers such as Google AI Overviews, ChatGPT, Gemini and Perplexity.",
+  },
+  {
+    label: "Main work",
+    seo: "Keyword research, on-page SEO, technical SEO, content and relevant links.",
+    geo: "Clear answers, FAQs, structured data, consistent business details and topical authority.",
+  },
+  {
+    label: "How it's tracked",
+    seo: "Impressions, clicks and rankings in Google Search Console, and visits in GA4.",
+    geo: "Brand mentions and citations in AI answers, checked with regular monitoring.",
   },
 ] as const;
 
@@ -228,6 +251,10 @@ export const faqs = [
   {
     q: "What is AI SEO, and how does generative engine optimization (GEO) help my business?",
     a: "AI SEO means optimizing your website for AI-powered search as well as traditional results. It covers GEO (Generative Engine Optimization) and the closely related AEO (Answer Engine Optimization), the practice of making your content easy for AI-powered search tools to understand, trust and reference. It focuses on clear answers, strong entity signals, structured data and topical authority, which improves the chance of your brand being mentioned in AI-generated answers alongside traditional search results.",
+  },
+  {
+    q: "Do I need both SEO and GEO?",
+    a: "For most businesses, SEO comes first. AI search tools often draw on pages that search engines can already crawl and understand, so good SEO supports GEO. If your buyers also research with AI tools, adding GEO helps your content answer their questions clearly. The Starter and Growth plans cover SEO, and the SEO + GEO Growth plan covers both.",
   },
   {
     q: "Do you work with businesses outside Tamil Nadu?",

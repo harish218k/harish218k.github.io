@@ -9,7 +9,7 @@ export function Process() {
         <SectionHeading
           id="process-title"
           eyebrow="How it works"
-          title="How my SEO process works"
+          title="How my SEO and GEO process works"
           intro="A clear, repeatable monthly process, so you always know what's being done and why."
         />
         <ol className="relative mt-16 grid gap-8 lg:grid-cols-5 lg:gap-6">
