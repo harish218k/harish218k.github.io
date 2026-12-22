@@ -11,7 +11,7 @@ export function About() {
       <div className="container-x grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
         <Reveal className="lg:sticky lg:top-28 lg:self-start">
           <span className="eyebrow">About</span>
-          <h2 id="about-title" className="mt-4 text-3xl font-bold sm:text-4xl">Why choose my SEO services?</h2>
+          <h2 id="about-title" className="mt-4 text-3xl font-bold sm:text-4xl">Why choose my SEO and GEO services?</h2>
           <p className="mt-5 text-base leading-relaxed text-ink-600 sm:text-lg">
             I&apos;m {siteConfig.ownerName}, an independent SEO and GEO consultant based in {siteConfig.location}. I help small
             businesses, manufacturers, exporters and local service providers get found on Google and in AI-powered search.

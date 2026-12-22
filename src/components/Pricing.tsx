@@ -19,7 +19,7 @@ export function Pricing() {
         <SectionHeading
           id="pricing-title"
           eyebrow="Monthly SEO packages"
-          title="Affordable SEO packages in India"
+          title="Affordable SEO and GEO packages in India"
           intro="Simple, transparent monthly subscriptions for businesses of every size. No long-term lock-in, and every deliverable listed upfront."
         />
 

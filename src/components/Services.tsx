@@ -11,7 +11,7 @@ export function Services() {
         <SectionHeading
           id="services-title"
           eyebrow="Services"
-          title="SEO and AI SEO services that cover every part of search"
+          title="SEO and GEO services for Google and AI search"
           intro="From technical foundations to AI search visibility, each service is delivered hands-on as part of your monthly plan."
         />
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
