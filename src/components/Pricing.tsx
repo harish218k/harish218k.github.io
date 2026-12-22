@@ -19,8 +19,8 @@ export function Pricing() {
         <SectionHeading
           id="pricing-title"
           eyebrow="Monthly SEO packages"
-          title="Simple, transparent monthly subscriptions"
-          intro="Affordable SEO packages for businesses across India. Billed monthly, no long-term lock-in, and every deliverable listed upfront."
+          title="Affordable SEO packages in India"
+          intro="Simple, transparent monthly subscriptions for businesses of every size. No long-term lock-in, and every deliverable listed upfront."
         />
 
         <div className="mt-14 grid items-stretch gap-6 lg:grid-cols-3">
