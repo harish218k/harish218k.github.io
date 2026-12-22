@@ -18,8 +18,8 @@ export function Hero() {
             <Sparkles className="h-3.5 w-3.5" aria-hidden="true" /> SEO Freelancer · {siteConfig.location}
           </span>
           <h1 id="hero-title" className="mt-5 text-[2.35rem] leading-[1.1] font-extrabold sm:text-5xl lg:text-[3.35rem]">
-            SEO &amp; GEO Services in India for{" "}
-            <span className="bg-gradient-to-r from-brand-600 to-violet-500 bg-clip-text text-transparent">Google and AI Search</span>
+            {siteConfig.seo.headline.lead}{" "}
+            <span className="bg-gradient-to-r from-brand-600 to-violet-500 bg-clip-text text-transparent">{siteConfig.seo.headline.highlight}</span>
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-600 sm:text-lg">
             SEO to improve your Google visibility and attract qualified traffic. Generative engine optimization (GEO) to get your
