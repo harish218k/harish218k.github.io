@@ -13,8 +13,8 @@ export function About() {
           <span className="eyebrow">About</span>
           <h2 id="about-title" className="mt-4 text-3xl font-bold sm:text-4xl">Why choose my SEO and GEO services?</h2>
           <p className="mt-5 text-base leading-relaxed text-ink-600 sm:text-lg">
-            I&apos;m {siteConfig.ownerName}, an independent SEO and GEO consultant based in {siteConfig.location}. I help small
-            businesses, manufacturers, exporters and local service providers get found on Google and in AI-powered search.
+            {siteConfig.brandName} is the freelance SEO and GEO service run by {siteConfig.ownerName}, an independent consultant based
+            in {siteConfig.location}. I help small businesses, manufacturers, exporters and local service providers get found on Google and in AI-powered search.
           </p>
           <p className="mt-4 text-base leading-relaxed text-ink-600">
             As a freelance SEO consultant, I keep things simple: a clear monthly plan, practical work on your website, and honest
