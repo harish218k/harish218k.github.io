@@ -29,7 +29,7 @@ export function GET() {
           </div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <span style={{ fontSize: 66, fontWeight: 800, lineHeight: 1.1, letterSpacing: -1.5 }}>SEO &amp; GEO Services in India</span>
+          <span style={{ fontSize: 66, fontWeight: 800, lineHeight: 1.1, letterSpacing: -1.5 }}>SEO Services in India</span>
           <span style={{ fontSize: 30, color: "#475569", marginTop: 22 }}>Monthly SEO + GEO packages from ₹4,999 for businesses across India</span>
         </div>
         <div style={{ display: "flex", gap: 14 }}>

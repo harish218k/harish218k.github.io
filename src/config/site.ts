@@ -16,7 +16,7 @@ function resolveSiteUrl() {
 }
 
 /** Homepage headline. The H1 and the meta title are both built from this, so they always match. */
-const headline = { lead: "SEO & GEO Services in India for", highlight: "Google and AI Search" } as const;
+const headline = { lead: "SEO Services in India for", highlight: "Google and AI Search" } as const;
 
 export const siteConfig = {
   url: resolveSiteUrl(),
@@ -48,7 +48,7 @@ export const siteConfig = {
     headline,
     title: `${headline.lead} ${headline.highlight}`,
     description:
-      "SEO and GEO services in India to grow your visibility on Google and in AI answers. On-page, technical and AI SEO by a Tamil Nadu freelancer, from ₹4,999/month.",
+      "SEO services in India to grow your visibility on Google and in AI answers. On-page, technical SEO and GEO by a Tamil Nadu freelancer, from ₹4,999/month.",
   },
 } as const;
 

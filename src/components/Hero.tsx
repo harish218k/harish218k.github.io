@@ -22,7 +22,7 @@ export function Hero() {
             <span className="bg-gradient-to-r from-brand-600 to-violet-500 bg-clip-text text-transparent">{siteConfig.seo.headline.highlight}</span>
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-600 sm:text-lg">
-            SEO to improve your Google visibility and attract qualified traffic. Generative engine optimization (GEO) to get your
+            SEO services to improve your Google visibility and attract qualified traffic. Generative engine optimization (GEO) to get your
             business discovered in AI-powered search. Simple monthly plans from an independent freelancer.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
