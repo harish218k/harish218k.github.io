@@ -5,12 +5,15 @@ import { faqs, plans, services } from "@/data/content";
 export function JsonLd() {
   const { url, brandName, ownerName, email, phone, location, social } = siteConfig;
   const sameAs = Object.values(social).filter(Boolean);
+  // Canonical homepage URL. Google matches the WebSite url against this when it picks a site name.
+  const homeUrl = `${url}/`;
+  const host = new URL(url).hostname.toLowerCase();
 
   const business: Record<string, unknown> = {
     "@type": "ProfessionalService",
     "@id": `${url}/#business`,
     name: brandName,
-    url,
+    url: homeUrl,
     description: siteConfig.seo.description,
     image: `${url}/og-image.png`,
     logo: `${url}/apple-icon.png`,
@@ -54,15 +57,17 @@ export function JsonLd() {
     {
       "@type": "WebSite",
       "@id": `${url}/#website`,
-      url,
+      url: homeUrl,
       name: brandName,
+      // Fallback site name, so results don't fall back to the host's name ("GitHub").
+      alternateName: [host],
       inLanguage: "en-IN",
       publisher: { "@id": `${url}/#business` },
     },
     {
       "@type": "WebPage",
       "@id": `${url}/#webpage`,
-      url,
+      url: homeUrl,
       name: siteConfig.seo.title,
       description: siteConfig.seo.description,
       isPartOf: { "@id": `${url}/#website` },
